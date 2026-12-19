@@ -51,7 +51,7 @@ See all repositories [here](https://github.com/VIKRAMTHONTANAAL?tab=repositories
 
 ## Performance
 <table><tr>
-<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/k6.svg" alt="K6" width="30" height="30"/></td>
+<td><img src="https://cdn.simpleicons.org/k6/7D64FF" alt="K6" width="30" height="30"/></td>
 <td><img src="https://img.shields.io/badge/JMeter-D22128?style=flat" alt="JMeter"/></td>
 <td><img src="https://img.shields.io/badge/Locust-2E7D32?style=flat" alt="Locust"/></td>
 </tr></table>
