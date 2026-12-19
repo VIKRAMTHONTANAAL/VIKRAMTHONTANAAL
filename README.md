@@ -10,7 +10,7 @@
 - 📈 Design load and NFR tests with clear latency and error-rate thresholds
 - 🏅 Bravo Award and three SPOT Awards for quality impact
 
-**Stack:** Java · Python · REST Assured · Cucumber · TestNG · K6 · GitHub Actions · AWS
+**Stack:** Java · Python · TypeScript · REST Assured · Cucumber · TestNG · Playwright · K6 · GitHub Actions · AWS
 
 ## 🔭 What I'm working on
 
@@ -23,61 +23,71 @@
 
 - **UAF (Universal Automation Framework)**: one framework for web, mobile and API testing
 - **Data Structures & Algorithms in Java**: practice solutions and notes
+- **[Playwright + TypeScript](https://github.com/VIKRAMTHONTANAAL/playwright_project)**: UI test automation with Playwright Test
 
 See all repositories [here](https://github.com/VIKRAMTHONTANAAL?tab=repositories).
 
 ## Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?logo=ruby&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1)
+<table><tr>
+<td><img src="https://www.vectorlogo.zone/logos/java/java-icon.svg" alt="Java" width="30" height="30"/></td>
+<td><img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="Python" width="30" height="30"/></td>
+<td><img src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg" alt="TypeScript" width="30" height="30"/></td>
+<td><img src="https://www.vectorlogo.zone/logos/javascript/javascript-icon.svg" alt="JavaScript" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/ruby.svg" alt="Ruby" width="30" height="30"/></td>
+<td><img src="https://img.shields.io/badge/SQL-4479A1?style=flat" alt="SQL"/></td>
+</tr></table>
 
 ## API & Test Automation
-
-![REST Assured](https://img.shields.io/badge/REST_Assured-109D58)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?logo=cucumber&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-DD0031)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
-![Appium](https://img.shields.io/badge/Appium-662D91?logo=appium&logoColor=white)
+<table><tr>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/playwright.svg" alt="Playwright" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/selenium.svg" alt="Selenium" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/cucumber.svg" alt="Cucumber" width="30" height="30"/></td>
+<td><img src="https://www.vectorlogo.zone/logos/pytest/pytest-icon.svg" alt="Pytest" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/postman-icon.svg" alt="Postman" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/appium.svg" alt="Appium" width="30" height="30"/></td>
+<td><img src="https://img.shields.io/badge/REST_Assured-109D58?style=flat" alt="REST Assured"/></td>
+<td><img src="https://img.shields.io/badge/TestNG-DD0031?style=flat" alt="TestNG"/></td>
+</tr></table>
 
 ## Performance
-
-![K6](https://img.shields.io/badge/K6-7D64FF?logo=k6&logoColor=white)
-![JMeter](https://img.shields.io/badge/JMeter-D22128?logo=apachejmeter&logoColor=white)
-![Locust](https://img.shields.io/badge/Locust-2E7D32)
+<table><tr>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/k6.svg" alt="K6" width="30" height="30"/></td>
+<td><img src="https://img.shields.io/badge/JMeter-D22128?style=flat" alt="JMeter"/></td>
+<td><img src="https://img.shields.io/badge/Locust-2E7D32?style=flat" alt="Locust"/></td>
+</tr></table>
 
 ## CI/CD & DevOps
-
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
-![CircleCI](https://img.shields.io/badge/CircleCI-343434?logo=circleci&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?logo=gradle&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+<table><tr>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/github-actions.svg" alt="GitHub Actions" width="30" height="30"/></td>
+<td><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/circleci.svg" alt="CircleCI" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/gradle.svg" alt="Gradle" width="30" height="30"/></td>
+<td><img src="https://www.vectorlogo.zone/logos/apache_maven/apache_maven-icon.svg" alt="Maven" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/docker-icon.svg" alt="Docker" width="30" height="30"/></td>
+<td><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/git-icon.svg" alt="Git" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/linux-tux.svg" alt="Linux" width="30" height="30"/></td>
+</tr></table>
 
 ## Cloud & Databases
-
-![AWS](https://img.shields.io/badge/AWS-232F3E)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6)
-![Oracle](https://img.shields.io/badge/Oracle-F80000)
+<table><tr>
+<td><img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/postgresql.svg" alt="PostgreSQL" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/aws-dynamodb.svg" alt="DynamoDB" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/oracle.svg" alt="Oracle" width="30" height="30"/></td>
+</tr></table>
 
 ## Reporting & Test Management
-
-![Allure](https://img.shields.io/badge/Allure-FF6A00)
-![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
-![Confluence](https://img.shields.io/badge/Confluence-172B4D?logo=confluence&logoColor=white)
-![Xray](https://img.shields.io/badge/Xray-1B7F3B)
+<table><tr>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/jira.svg" alt="Jira" width="30" height="30"/></td>
+<td><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/confluence.svg" alt="Confluence" width="30" height="30"/></td>
+<td><img src="https://img.shields.io/badge/Allure-6E4AFF?style=flat" alt="Allure"/></td>
+<td><img src="https://img.shields.io/badge/Xray-1B7F3B?style=flat" alt="Xray"/></td>
+</tr></table>
 
 ## 🌐 Socials
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/vikram-thonthanaal-98b65b148)
-[![CV](https://img.shields.io/badge/CV-Website-000000?logo=githubpages&logoColor=white)](https://vikramthontanaal.github.io/CV)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:thontanaalvikram@gmail.com)
+<table><tr>
+<td><a href="https://linkedin.com/in/vikram-thonthanaal-98b65b148"><img src="https://www.vectorlogo.zone/logos/linkedin/linkedin-icon.svg" alt="LinkedIn" height="30" width="30"/></a></td>
+<td><a href="mailto:thontanaalvikram@gmail.com"><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/google-gmail.svg" alt="Email" height="30" width="30"/></a></td>
+<td><a href="https://vikramthontanaal.github.io/CV"><img src="https://img.shields.io/badge/CV-Website-000000?style=flat" alt="CV website"/></a></td>
+</tr></table>
